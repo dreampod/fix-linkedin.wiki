@@ -9,10 +9,10 @@ Welcome to the fix-linkedin wiki!
 
 **Scope Clarification**
 We are considering these following pages to touch with the extension: 
-https://www.linkedin.com/feed/
-https://www.linkedin.com/mynetwork/
-https://www.linkedin.com/messaging/
-https://www.linkedin.com/notifications/
+https://www.linkedin.com/feed/  
+https://www.linkedin.com/mynetwork/  
+https://www.linkedin.com/messaging/  
+https://www.linkedin.com/notifications/  
 
 ## Phase 2
 Re-think toolbar and what folks want to see. Talk about getting analytics to make better UI decisions
