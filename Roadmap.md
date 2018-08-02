@@ -6,3 +6,6 @@ Welcome to the fix-linkedin wiki!
 2. Make links more organized
 3. Re-think column layout, by allowing hide the left bar and expanding the readable area
 4. Improved web experience with smaller laptops & older devices
+
+## Phase 2
+Re-think toolbar and what folks want to see. Talk about getting analytics to make better UI decisions
